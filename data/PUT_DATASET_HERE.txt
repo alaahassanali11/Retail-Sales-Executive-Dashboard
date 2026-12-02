@@ -1,5 +1,0 @@
-Download Sample - Superstore.csv from:
-https://raw.githubusercontent.com/mikemooreviz/superstore/master/superstore.csv
-
-Place the downloaded file in this folder. Do not rename it.
-Then run: python clean_data.py
